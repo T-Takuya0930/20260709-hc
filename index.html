@@ -3,38 +3,13 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <link rel="stylesheet" href="style.css" />
-        <title>カスタム成果物</title>
+        <title>20260709-HC</title>
     </head>
     <body>
-        <div class="circle" style="animation: spin 5s linear infinite">
-            <div class="center"></div>
-        </div>
-        <br />
-        <p>速度</p>
-        <input
-            type="range"
-            name="speed"
-            min="0.1"
-            max="5"
-            value="1"
-            step="0.1"
-            onchange="updateSpeed(this.value)"
-            label="速度"
-        />
-        <br />
-        <p>画像</p>
-        <input type="file" name="file" onchange="updateImage(this.files[0])" />
-        <script>
-            function updateSpeed(value) {
-                const circle = document.querySelector(".circle");
-                const invertedValue = 5.1 - parseFloat(value);
-                circle.style.animationDuration = `${invertedValue}s`;
-            }
-            function updateImage(file) {
-                const circle = document.querySelector(".circle");
-                circle.style.backgroundImage = `url(${URL.createObjectURL(file)})`;
-            }
-        </script>
+        <h1>目次</h1>
+        <ul>
+            <li><a href="custom/index.html">custom</a></li>
+            <li><a href="bgp/index.html">background-position</a></li>
+        </ul>
     </body>
 </html>
