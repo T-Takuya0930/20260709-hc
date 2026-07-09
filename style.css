@@ -1,0 +1,28 @@
+@charset "UTF-8";
+
+.circle {
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    background-image: url("tamm-cat.png");
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.center {
+    width: 60px;
+    height: 60px;
+    border-radius: 80%;
+    background-color: black;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
