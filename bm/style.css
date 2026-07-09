@@ -1,0 +1,21 @@
+@charset "UTF-8";
+
+h1 {
+    background: #9876;
+    width: 800px;
+    height: 200px;
+    padding: 40px;
+    border: solid 4px #1ab;
+    margin: 0;
+}
+
+div {
+    background: tomato;
+    width: 50%;
+    height: 200px;
+    padding: 100px;
+    border: dashed 10px yellow;
+    margin: 100px;
+    font-size: 20px;
+    text-align: center;
+}

@@ -1,0 +1,26 @@
+@charset "UTF-8";
+
+div {
+    width: 600px;
+    height: 600px;
+    border: 1px solid #000;
+    margin: 1em 0;
+    color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bg-1 {
+    background: #1cc4ab;
+}
+
+.bg-2 {
+    background: url("dog.jpg") center / contain no-repeat;
+}
+
+.bg-3 {
+    background: url("dog.jpg") right top / cover fixed no-repeat;
+}
